@@ -1,0 +1,46 @@
+[
+    {
+        "date": "2026-02-06 00:48",
+        "name": "keshav",
+        "age": 15,
+        "symptoms": "Diabetes",
+        "predicted_disease": "Diabetes",
+        "recommended_medicines": [
+            "Metformin",
+            "Insulin"
+        ]
+    },
+    {
+        "date": "2026-02-06 00:48",
+        "name": "Kartik",
+        "age": 7,
+        "symptoms": "cold\n",
+        "predicted_disease": "Cold",
+        "recommended_medicines": [
+            "Cetirizine",
+            "Azithromycin"
+        ]
+    },
+    {
+        "date": "2026-02-07 11:58",
+        "name": "mayank",
+        "age": 20,
+        "symptoms": "fever",
+        "predicted_disease": "Cold",
+        "recommended_medicines": [
+            "Cetirizine",
+            "Azithromycin"
+        ]
+    },
+    {
+        "date": "2026-02-09 10:11",
+        "name": "keshav",
+        "age": 1,
+        "symptoms": "fever",
+        "predicted_disease": "Cold",
+        "recommended_medicines": [
+            "Cetirizine",
+            "Azithromycin"
+        ]
+    }
+]
